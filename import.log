@@ -1,0 +1,142 @@
+[DEBUG] Am gasit 20 link-uri in C:\Users\enaru\Desktop\test\linkuri.txt
+
+[SCRAPING] Preiau datele complete pentru ID 28003...
+  [DIAGNOSTIC R1] 16 celule: ['2026', 'MLS Cup Playoffs', '2', '2', '0.00', '-', '-', '-', '1', '-', '-', '-', '-', '-', '-', "180'"] -> PARSAT OK (26/27 | Inter Miami CF | MLS Cup Playoffs | M:2 G:0 A:0 Min:180)
+  [DIAGNOSTIC R2] 16 celule: ['2026', 'MLS', '31', '31', '1.61', '26', '14', '-', '5', '-', '-', '2', '1', '1', "102'", "2,664'"] -> PARSAT OK (26/27 | Inter Miami CF | Major League Soccer | M:31 G:26 A:14 Min:2664)
+  [DIAGNOSTIC R3] 16 celule: ['2026', 'Campeones Cup', '1', '1', '3.00', '1', '1', '-', '-', '-', '-', '-', '-', '-', "90'", "90'"] -> PARSAT OK (26/27 | Inter Miami CF | Campeones Cup | M:1 G:1 A:1 Min:90)
+[GASIT] Jucator: Lionel Messi
+[OK] Am extras 24 sezoane pentru Lionel Messi (Trofee: 68 Ind, 49 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 8198...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Saudi Pro League', '13', '13', '2.15', '10', '-', '-', '-', '-', '-', '1', '3', '-', "104'", "1,040'"] -> PARSAT OK (26/27 | Al-Nassr FC | Saudi Pro League | M:13 G:10 A:0 Min:1040)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'AFC Champions League', '3', '3', '2.00', '2', '-', '-', '-', '-', '-', '-', '-', '1', "135'", "270'"] -> PARSAT OK (26/27 | Al-Nassr FC | AFC Champions League Elite | M:3 G:2 A:0 Min:270)
+  [DIAGNOSTIC R3] 16 celule: ['26/27', "King's Cup", '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-'] -> SARIT (0 meciuri)
+[GASIT] Jucator: Cristiano Ronaldo
+[OK] Am extras 25 sezoane pentru Cristiano Ronaldo (Trofee: 54 Ind, 35 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 342229...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '15', '15', '2.40', '14', '3', '-', '3', '-', '-', '-', '3', '3', "96'", "1,338'"] -> PARSAT OK (26/27 | Real Madrid | LaLiga | M:15 G:14 A:3 Min:1338)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '5', '5', '3.00', '6', '2', '-', '-', '-', '-', '-', '2', '-', "75'", "448'"] -> PARSAT OK (26/27 | Real Madrid | UEFA Champions League | M:5 G:6 A:2 Min:448)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'LaLiga', '32', '31', '2.29', '25', '5', '-', '3', '-', '-', '2', '9', '8', "104'", "2,606'"] -> PARSAT OK (25/26 | Real Madrid | LaLiga | M:31 G:25 A:5 Min:2606)
+[GASIT] Jucator: Kylian Mbappé
+[OK] Am extras 12 sezoane pentru Kylian Mbappé (Trofee: 24 Ind, 21 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 937958...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '15', '15', '2.80', '12', '12', '-', '4', '-', '-', '-', '5', '1', "103'", "1,237'"] -> PARSAT OK (26/27 | FC Barcelona | LaLiga | M:15 G:12 A:12 Min:1237)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '4', '4', '2.25', '3', '4', '-', '-', '-', '-', '-', '-', '-', "120'", "360'"] -> PARSAT OK (26/27 | FC Barcelona | UEFA Champions League | M:4 G:3 A:4 Min:360)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'LaLiga', '28', '28', '2.43', '16', '12', '-', '1', '-', '-', '2', '10', '3', "142'", "2,270'"] -> PARSAT OK (25/26 | FC Barcelona | LaLiga | M:28 G:16 A:12 Min:2270)
+[GASIT] Jucator: Lamine Yamal
+[OK] Am extras 5 sezoane pentru Lamine Yamal (Trofee: 5 Ind, 8 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 68290...
+  [DIAGNOSTIC R1] 16 celule: ['2026', 'Série A', '19', '19', '1.95', '10', '4', '-', '9', '-', '1', '1', '6', '5', "156'", "1,563'"] -> PARSAT OK (26/27 | Santos FC | Campeonato Brasileiro Série A | M:19 G:10 A:4 Min:1563)
+  [DIAGNOSTIC R2] 16 celule: ['2026', 'Copa Sudamericana', '5', '5', '1.80', '2', '2', '-', '1', '-', '-', '1', '-', '-', "203'", "405'"] -> PARSAT OK (26/27 | Santos FC | Copa Sudamericana | M:5 G:2 A:2 Min:405)
+  [DIAGNOSTIC R3] 16 celule: ['2026', 'Copa do Brasil', '5', '5', '1.80', '-', '2', '-', '2', '-', '-', '1', '2', '-', '-', "354'"] -> PARSAT OK (26/27 | Santos FC | Copa do Brasil | M:5 G:0 A:2 Min:354)
+[GASIT] Jucator: Neymar
+[OK] Am extras 18 sezoane pentru Neymar (Trofee: 6 Ind, 31 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 418560...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Premier League', '13', '13', '2.00', '11', '-', '-', '-', '-', '-', '-', '1', '-', "105'", "1,160'"] -> PARSAT OK (26/27 | Manchester City | Premier League | M:13 G:11 A:0 Min:1160)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '5', '4', '1.75', '5', '-', '-', '1', '-', '-', '-', '-', '-', "72'", "360'"] -> PARSAT OK (26/27 | Manchester City | UEFA Champions League | M:4 G:5 A:0 Min:360)
+  [DIAGNOSTIC R3] 16 celule: ['26/27', 'EFL Cup', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-'] -> SARIT (0 meciuri)
+[GASIT] Jucator: Erling Haaland
+[OK] Am extras 11 sezoane pentru Erling Haaland (Trofee: 19 Ind, 13 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 581678...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '14', '14', '2.00', '5', '5', '-', '2', '1', '-', '1', '6', '-', "227'", "1,136'"] -> PARSAT OK (26/27 | Real Madrid | LaLiga | M:14 G:5 A:5 Min:1136)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '5', '5', '2.60', '2', '1', '-', '-', '-', '-', '1', '2', '-', "200'", "399'"] -> PARSAT OK (26/27 | Real Madrid | UEFA Champions League | M:5 G:2 A:1 Min:399)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'LaLiga', '28', '28', '1.96', '6', '4', '-', '3', '-', '-', '6', '8', '-', "320'", "1,918'"] -> PARSAT OK (25/26 | Real Madrid | LaLiga | M:28 G:6 A:4 Min:1918)
+[GASIT] Jucator: Jude Bellingham
+[OK] Am extras 8 sezoane pentru Jude Bellingham (Trofee: 7 Ind, 7 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 683840...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '15', '15', '2.80', '1', '4', '-', '1', '-', '-', '2', '7', '-', "1,115'", "1,115'"] -> PARSAT OK (26/27 | FC Barcelona | LaLiga | M:15 G:1 A:4 Min:1115)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '5', '5', '2.60', '-', '1', '-', '-', '-', '-', '-', '5', '-', '-', "311'"] -> PARSAT OK (26/27 | FC Barcelona | UEFA Champions League | M:5 G:0 A:1 Min:311)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'LaLiga', '30', '29', '2.48', '2', '9', '-', '-', '1', '-', '6', '11', '-', "1,055'", "2,110'"] -> PARSAT OK (25/26 | FC Barcelona | LaLiga | M:29 G:2 A:9 Min:2110)
+[GASIT] Jucator: Pedri
+[OK] Am extras 8 sezoane pentru Pedri (Trofee: 1 Ind, 10 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 371998...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '11', '11', '2.18', '2', '3', '-', '2', '-', '1', '2', '4', '-', "399'", "798'"] -> PARSAT OK (26/27 | Real Madrid | LaLiga | M:11 G:2 A:3 Min:798)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '5', '5', '2.00', '1', '-', '-', '-', '-', '-', '-', '4', '-', "387'", "387'"] -> PARSAT OK (26/27 | Real Madrid | UEFA Champions League | M:5 G:1 A:0 Min:387)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'LaLiga', '36', '36', '2.31', '16', '6', '-', '8', '-', '-', '4', '14', '4', "177'", "2,825'"] -> PARSAT OK (25/26 | Real Madrid | LaLiga | M:36 G:16 A:6 Min:2825)
+[GASIT] Jucator: Vinicius Junior
+[OK] Am extras 10 sezoane pentru Vinicius Junior (Trofee: 4 Ind, 14 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 44352...
+  [DIAGNOSTIC R1] 16 celule: ['2026', 'MLS Cup Playoffs', '2', '2', '0.00', '-', '-', '-', '-', '-', '-', '1', '1', '-', '-', "61'"] -> PARSAT OK (26/27 | Inter Miami CF | MLS Cup Playoffs | M:2 G:0 A:0 Min:61)
+  [DIAGNOSTIC R2] 16 celule: ['2026', 'MLS', '33', '30', '1.73', '17', '7', '-', '2', '-', '-', '5', '7', '2', "129'", "2,201'"] -> PARSAT OK (26/27 | Inter Miami CF | Major League Soccer | M:30 G:17 A:7 Min:2201)
+  [DIAGNOSTIC R3] 16 celule: ['2026', 'Campeones Cup', '1', '1', '3.00', '-', '1', '-', '-', '-', '-', '-', '-', '-', '-', "90'"] -> PARSAT OK (26/27 | Inter Miami CF | Campeones Cup | M:1 G:0 A:1 Min:90)
+[GASIT] Jucator: Luis Suárez
+[OK] Am extras 22 sezoane pentru Luis Suárez (Trofee: 14 Ind, 27 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 38253...
+  [DIAGNOSTIC R1] 16 celule: ['2026', 'MLS Cup Playoffs', '2', '2', '0.00', '1', '-', '-', '-', '-', '-', '-', '-', '-', "180'", "180'"] -> PARSAT OK (26/27 | Chicago Fire FC | MLS Cup Playoffs | M:2 G:1 A:0 Min:180)
+  [DIAGNOSTIC R2] 16 celule: ['2026', 'MLS', '19', '19', '1.26', '9', '4', '-', '1', '-', '-', '4', '6', '3', "148'", "1,333'"] -> PARSAT OK (26/27 | Chicago Fire FC | Major League Soccer | M:19 G:9 A:4 Min:1333)
+  [DIAGNOSTIC R3] 16 celule: ['2026', 'Leagues Cup', '4', '4', '2.25', '1', '-', '-', '-', '-', '-', '-', '2', '-', "312'", "312'"] -> PARSAT OK (26/27 | Chicago Fire FC | Leagues Cup | M:4 G:1 A:0 Min:312)
+[GASIT] Jucator: Robert Lewandowski
+[OK] Am extras 20 sezoane pentru Robert Lewandowski (Trofee: 33 Ind, 33 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 88755...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Serie A', '12', '12', '1.75', '4', '1', '-', '-', '-', '-', '6', '4', '1', "175'", "700'"] -> PARSAT OK (26/27 | SSC Napoli | Serie A | M:12 G:4 A:1 Min:700)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '5', '5', '0.80', '-', '1', '-', '1', '-', '-', '-', '1', '-', '-', "435'"] -> PARSAT OK (26/27 | SSC Napoli | UEFA Champions League | M:5 G:0 A:1 Min:435)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'Serie A', '18', '18', '2.00', '5', '2', '-', '1', '-', '-', '5', '9', '3', "234'", "1,169'"] -> PARSAT OK (25/26 | SSC Napoli | Serie A | M:18 G:5 A:2 Min:1169)
+[GASIT] Jucator: Kevin De Bruyne
+[OK] Am extras 19 sezoane pentru Kevin De Bruyne (Trofee: 9 Ind, 23 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 148455...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Süper Lig', '13', '13', '2.38', '9', '4', '-', '2', '-', '-', '1', '4', '1', "121'", "1,093'"] -> PARSAT OK (26/27 | Trabzonspor | Süper Lig | M:13 G:9 A:4 Min:1093)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'Conference League', '4', '4', '2.25', '3', '3', '-', '-', '-', '-', '-', '2', '1', "102'", "306'"] -> PARSAT OK (26/27 | Trabzonspor | UEFA Conference League | M:4 G:3 A:3 Min:306)
+  [DIAGNOSTIC R3] 16 celule: ['26/27', 'Europa League Qualifying', '2', '2', '0.00', '-', '-', '-', '-', '-', '-', '-', '1', '-', '-', "154'"] -> PARSAT OK (26/27 | Trabzonspor | UEFA Europa League Qualifying | M:2 G:0 A:0 Min:154)
+[GASIT] Jucator: Mohamed Salah
+[OK] Am extras 18 sezoane pentru Mohamed Salah (Trofee: 14 Ind, 13 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 132098...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Bundesliga', '10', '10', '2.10', '4', '7', '-', '-', '-', '-', '1', '4', '1', "184'", "735'"] -> PARSAT OK (26/27 | FC Bayern Munich | Bundesliga | M:10 G:4 A:7 Min:735)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'DFB-Pokal', '2', '1', '3.00', '2', '-', '-', '-', '-', '-', '-', '1', '1', "44'", "87'"] -> PARSAT OK (26/27 | FC Bayern Munich | DFB-Pokal | M:1 G:2 A:0 Min:87)
+  [DIAGNOSTIC R3] 16 celule: ['26/27', 'UEFA Champions League', '4', '4', '2.00', '4', '3', '-', '-', '-', '-', '-', '-', '2', "90'", "360'"] -> PARSAT OK (26/27 | FC Bayern Munich | UEFA Champions League | M:4 G:4 A:3 Min:360)
+[GASIT] Jucator: Harry Kane
+[OK] Am extras 17 sezoane pentru Harry Kane (Trofee: 18 Ind, 5 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 18922...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Saudi Pro League', '2', '2', '3.00', '1', '-', '-', '-', '-', '-', '-', '1', '1', "160'", "160'"] -> PARSAT OK (26/27 | Al-Hilal SFC | Saudi Pro League | M:2 G:1 A:0 Min:160)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', "King's Cup", '1', '1', '3.00', '-', '-', '-', '-', '-', '-', '1', '-', '-', '-', "25'"] -> PARSAT OK (26/27 | Al-Hilal SFC | King's Cup | M:1 G:0 A:0 Min:25)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'Saudi Pro League', '10', '10', '2.30', '9', '2', '-', '-', '-', '-', '1', '7', '-', "80'", "717'"] -> PARSAT OK (25/26 | Al-Hilal SFC | Saudi Pro League | M:10 G:9 A:2 Min:717)
+[GASIT] Jucator: Karim Benzema
+[OK] Am extras 23 sezoane pentru Karim Benzema (Trofee: 16 Ind, 35 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 27992...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Serie A', '12', '12', '2.33', '-', '2', '-', '1', '-', '-', '3', '5', '-', '-', "836'"] -> PARSAT OK (26/27 | AC Milan | Serie A | M:12 G:0 A:2 Min:836)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'Europa League', '4', '2', '1.50', '-', '-', '-', '-', '-', '-', '2', '-', '-', '-', "56'"] -> PARSAT OK (26/27 | AC Milan | UEFA Europa League | M:2 G:0 A:0 Min:56)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'Serie A', '36', '34', '1.91', '2', '3', '-', '4', '-', '-', '2', '7', '-', "1,408'", "2,816'"] -> PARSAT OK (25/26 | AC Milan | Serie A | M:34 G:2 A:3 Min:2816)
+[GASIT] Jucator: Luka Modrić
+[OK] Am extras 24 sezoane pentru Luka Modrić (Trofee: 19 Ind, 33 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 357565...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '12', '12', '2.75', '1', '1', '-', '1', '-', '-', '3', '4', '-', "810'", "810'"] -> PARSAT OK (26/27 | FC Barcelona | LaLiga | M:12 G:1 A:1 Min:810)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '4', '4', '2.25', '-', '-', '-', '-', '-', '-', '1', '2', '-', '-', "248'"] -> PARSAT OK (26/27 | FC Barcelona | UEFA Champions League | M:4 G:0 A:0 Min:248)
+  [DIAGNOSTIC R3] 16 celule: ['26/27', 'Community Shield', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-', '-'] -> SARIT (0 meciuri)
+[GASIT] Jucator: Rodri
+[OK] Am extras 12 sezoane pentru Rodri (Trofee: 2 Ind, 18 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 288230...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'Ligue 1', '8', '8', '2.00', '2', '3', '-', '-', '-', '-', '3', '5', '-', "201'", "401'"] -> PARSAT OK (26/27 | Paris Saint-Germain | Ligue 1 | M:8 G:2 A:3 Min:401)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '4', '4', '2.00', '4', '3', '-', '-', '-', '-', '1', '3', '1', "48'", "191'"] -> PARSAT OK (26/27 | Paris Saint-Germain | UEFA Champions League | M:4 G:4 A:3 Min:191)
+  [DIAGNOSTIC R3] 16 celule: ['26/27', 'Trophée des Champions', '1', '1', '1.00', '-', '-', '-', '-', '-', '-', '1', '-', '-', '-', "30'"] -> PARSAT OK (26/27 | Paris Saint-Germain | Trophée des Champions | M:1 G:0 A:0 Min:30)
+[GASIT] Jucator: Ousmane Dembélé
+[OK] Am extras 13 sezoane pentru Ousmane Dembélé (Trofee: 8 Ind, 23 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 566723...
+  [DEBUG HTML] Nu am gasit tabelul de statistici pentru Necunoscut. Titlu pagina: Fara titlu
+  [DEBUG HTML] HTML salvat in 'C:\Users\enaru\Desktop\test\debug_page.html' pentru inspectie.
+[GASIT] Jucator: Necunoscut
+[OK] Am extras 0 sezoane pentru Necunoscut (Trofee: 0 Ind, 0 Ech).
+
+[SCRAPING] Preiau datele complete pentru ID 411295...
+  [DIAGNOSTIC R1] 16 celule: ['26/27', 'LaLiga', '14', '14', '2.86', '19', '3', '-', '1', '-', '-', '1', '7', '4', "57'", "1,083'"] -> PARSAT OK (26/27 | FC Barcelona | LaLiga | M:14 G:19 A:3 Min:1083)
+  [DIAGNOSTIC R2] 16 celule: ['26/27', 'UEFA Champions League', '4', '4', '2.00', '4', '-', '-', '1', '-', '-', '1', '3', '-', "54'", "215'"] -> PARSAT OK (26/27 | FC Barcelona | UEFA Champions League | M:4 G:4 A:0 Min:215)
+  [DIAGNOSTIC R3] 16 celule: ['25/26', 'LaLiga', '24', '22', '2.64', '13', '3', '-', '5', '-', '-', '4', '14', '3', "107'", "1,389'"] -> PARSAT OK (25/26 | FC Barcelona | LaLiga | M:22 G:13 A:3 Min:1389)
+[GASIT] Jucator: Raphinha
+[OK] Am extras 12 sezoane pentru Raphinha (Trofee: 3 Ind, 9 Ech).
+
+[FINALIZAT] Importul din Transfermarkt s-a incheiat!

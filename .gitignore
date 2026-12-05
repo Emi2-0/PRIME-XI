@@ -1,0 +1,28 @@
+@'
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+ms-playwright/
+*.exe
+debug_*.html
+cache_poze/
+.scriere_test
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+!fotbal_stats.db
+!screenshots/
+'@ | Set-Content -Encoding UTF8 .gitignore
+
+Remove-Item -Recurse -Force .git -ErrorAction SilentlyContinue
+git init
+git branch -M main
+git add .
+git status

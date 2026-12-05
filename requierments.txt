@@ -1,0 +1,7 @@
+customtkinter
+matplotlib
+pillow
+beautifulsoup4
+playwright
+playwright-stealth>=2
+pyinstaller
