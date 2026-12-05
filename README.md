@@ -1,4 +1,3 @@
-if (Test-Path requierments.txt) { git mv requierments.txt requirements.txt }
 
 @'
 # PRIME-XI
